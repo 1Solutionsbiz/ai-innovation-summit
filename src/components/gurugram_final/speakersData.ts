@@ -290,8 +290,8 @@ export const speakers = [
   },
   {
     name: "Vineet Shukla",
-    role: "Founder, ",
-    company: "Wayam AI",
+    role: "AI Transformation Leader ",
+    company: "",
     description: "",
     image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Vineet-Shukla.png",
     linkedin: "https://www.linkedin.com/in/shuklavineet/",
@@ -410,11 +410,96 @@ export const speakers = [
   // },
   {
     name: "Prashant Jha",
-    role: "Senior Director of Data Science",
+    role: "Senior Director of Data Science, ",
     company: "Gartner",
     description: "",
     image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Prashant-Jha.png",
     linkedin: "https://www.linkedin.com/in/prashantjha-ds/",
   },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    name: "Kushal Kumar Varshney",
+    role: "Assistant Vice President Information Technology (CIO), ",
+    company: "Juniper Green Energy",
+    description: "",
+    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Kushal-Kumar-Varshney.png",
+    linkedin: "#",
+  },
+  {
+    name: "Mansi Thapar",
+    role: "Global Head - Cyber Security & Infra, ",
+    company: "Apollo Tyres",
+    description: "",
+    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Mansi-Thapar.png",
+    linkedin: "#",
+  },
+  {
+    name: "Saurav Jain",
+    role: "Director, ",
+    company: "KPMG in India",
+    description: "",
+    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Saurav-Jain.png",
+    linkedin: "#",
+  },
+  {
+    name: "Ashish Rathi",
+    role: "Partner, AI Architecture and Engineering, ",
+    company: "KPMG in India",
+    description: "",
+    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Ashish-Rathi.png",
+    linkedin: "#",
+  },
+  {
+    name: "Dr. Kevika Singla",
+    role: "Director AI & Digital Transformation, ",
+    company: "Natwest Group",
+    description: "",
+    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Kevika-Singla.png",
+    linkedin: "#",
+  },
+  {
+    name: "Atishay Jain",
+    role: "Partner – Cybersecurity, Risk and AI Governance, ",
+    company: "KPMG in India",
+    description: "",
+    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Atishay-Jain.png",
+    linkedin: "#",
+  },
+  {
+    name: "Pradeep Kumar Singh",
+    role: "Chief Digital Officer, ",
+    company: "Medanta",
+    description: "",
+    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Pradeep-Kumar-Singh.png",
+    linkedin: "#",
+  },
+  {
+    name: "Manish Panjwani",
+    role: "Chief Technology Officer, ",
+    company: "Avis India",
+    description: "",
+    image: "https://olive-elk-842602.hostingersite.com/avtar.png",
+    linkedin: "#",
+  },
+
+
+
 
 ];
