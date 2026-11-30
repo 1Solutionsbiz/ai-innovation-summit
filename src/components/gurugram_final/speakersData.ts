@@ -495,8 +495,8 @@ export const speakers = [
     role: "Chief Technology Officer, ",
     company: "Avis India",
     description: "",
-    image: "https://olive-elk-842602.hostingersite.com/avtar.png",
-    linkedin: "#",
+    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Manish-Panjwani.png",
+    linkedin: "https://www.linkedin.com/in/manishpanjwani/",
   },
 
 
