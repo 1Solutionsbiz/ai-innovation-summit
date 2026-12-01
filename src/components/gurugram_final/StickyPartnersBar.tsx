@@ -12,7 +12,7 @@ const StickyPartnersBar = () => {
     >
       {partners.map((partner, index) => (
         <React.Fragment key={`${prefix}-${index}`}>
-          <div className="sticky-partner-item">
+          <div className={`sticky-partner-item ${partner.alt}-partner-item-sticky`} >
             <h3 className="sticky-partner-title">{partner.title}</h3>
             <img src={partner.image} className={`${partner.alt}-guru26-sticky`} alt={isClone ? "" : partner.alt} />
           </div>

@@ -30,7 +30,7 @@ export const partners = [
     alt: "Microsoft-Savex-Netscribes",
   },
   {
-    title: "EXHIBITOR",
+    title: "EXHIBITOR PARTNER",
     image: "https://olive-elk-842602.hostingersite.com/gurugram/partners/Infobip.png",
     alt: "Infobip",
   },
