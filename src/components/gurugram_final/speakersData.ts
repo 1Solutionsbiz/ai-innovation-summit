@@ -165,7 +165,7 @@ export const speakers = [
     role: "CISO, ",
     company: "Tata Digital",
     description: "",
-    image: "https://olive-elk-842602.hostingersite.com/avtar.png",
+    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Uttam-Kumar.png",
     linkedin: "#",
   },
   {
