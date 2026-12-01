@@ -291,15 +291,20 @@ const AGENDA_DATA: DayData[] = [
             ],
           },
           {
-            time: "09:45 AM – 10:00 AM ",
+            time: "09:40 AM – 10:00 AM ",
             section: "Keynotes — First Half",
             title:
-              "Opening Keynote From Assistance to Autonomy: The Enterprise AI Mandate for 2026",
+              "Opening Keynote ",
             contentSections: [
               {
                 type: "description",
                 description:
-                  "What enterprise AI leadership actually looks like when the boardroom demands ROI, the regulators demand governance, and the technology moves faster than either can keep up with - Where enterprise AI stands in India in 2026, the state of AI adoption across sectors - Why the shift from AI assistance to AI autonomy is a leadership decision, not just a technology decision - The structural choices, architectural, economic and cultural, that separate enduring AI deployments from those that stall - What the intelligent enterprise looks like from the inside and what leaders need to rethink",
+                  "From Assistance to Autonomy: The Enterprise AI Mandate for 2026",
+              },
+              {
+                type: "description",
+                description:
+                  "What enterprise AI leadership actually looks like when the boardroom demands ROI, the regulators demand governance, and the technology moves faster than either can keep up with  - Where enterprise AI stands in India in 2026, the state of AI adoption across sectors  - Why the shift from AI assistance to AI autonomy is a leadership decision, not just a technology decision  - The structural choices, architectural, economic and cultural, that separate enduring AI deployments from those that stall  - What the intelligent enterprise looks like from the inside and what leaders need to rethink ",
               },
               {
                 type: "speakers",
@@ -344,12 +349,7 @@ const AGENDA_DATA: DayData[] = [
           },
           {
             time: "10:30 AM – 10:45 AM",
-            title: "Tea & Coffee Break",
-            description: "Sponsor booths and Engagement Zone.",
-          },
-          {
-            time: "10:45 AM – 11:00 AM ",
-            title: "Partner Keynote Address",
+            title: "The AI ROI Illusion",
             contentSections: [
               {
                 type: "description",
@@ -360,9 +360,9 @@ const AGENDA_DATA: DayData[] = [
                 title: "Speaker",
                 speakers: [
                   {
-                    name: "Swapna Bapat",
+                    name: "Vivek Iyer",
                     role: "",
-                    roleLines: ["Head of Sales, India", "Atlassian"],
+                    roleLines: ["Head of Product - ITOM, ITAM, AIOps", "Atlassian"],
                     image: "https://olive-elk-842602.hostingersite.com/avtar.png",
                   },
                 ],
@@ -370,15 +370,20 @@ const AGENDA_DATA: DayData[] = [
             ],
           },
           {
-            time: "11:00 AM – 11:45 AM",
+            time: "10:45 AM – 11:30 AM",
             section: "Plenary Sessions — First Half ",
             title:
-              "Session 1: Leadership Panel The Technology Mandate: Scaling AI Where the Board Is Watching",
+              "Session 1: Leadership Panel",
             contentSections: [
               {
                 type: "description",
                 description:
-                  "The role of Technology CXOs has been permanently rewritten. From technology custodians to enterprise intelligence architects. Accountable to boards for AI ROI. Accountable to regulators for AI governance. Accountable to the workforce for how AI reshapes their jobs. \n This panel brings together India's most senior Tech-CXOs from manufacturing, BFSI, pharma, FMCG, and cross-industry enterprises for a frank conversation on how they are navigating the most consequential mandate transformation in a generation.  - Turning AI investment into a board-level ROI narrative  - Governing GPU costs, model lifecycles and AI infrastructure at scale  - Solving legacy integration, architecture debt and vendor lock-in  - Redrawing AI accountability across the C-suite  - Building the intelligent enterprise operating model  - Leading the workforce through AI-driven change, trust and capability ",
+                  "The Technology Mandate: Scaling AI Where the Board Is Watching",
+              },
+              {
+                type: "description",
+                description:
+                  "The role of Technology CXOs has been permanently rewritten. From technology custodians to enterprise intelligence architects. Accountable to boards for AI ROI. Accountable to regulators for AI governance. Accountable to the workforce for how AI reshapes their jobs. \n This panel brings together India's most senior Tech-CXOs from manufacturing, BFSI, pharma, FMCG, and cross-industry enterprises for a frank conversation on how they are navigating the most consequential mandate transformation in a generation. - Turning AI investment into a board-level ROI narrative - Governing GPU costs, model lifecycles and AI infrastructure at scale - Solving legacy integration, architecture debt and vendor lock-in - Redrawing AI accountability across the C-suite  - Building the intelligent enterprise operating model  - Leading the workforce through AI-driven change, trust and capability ",
               },
               {
                 type: "speakers",
@@ -420,19 +425,21 @@ const AGENDA_DATA: DayData[] = [
                     roleLines: ["Group CDIO", "Dr Lal PathLabs"],
                     image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Munender-Soperna.png",
                   },
+                  {
+                    name: "Vivek Iyer",
+                    role: "",
+                    roleLines: ["Head of Product - ITOM, ITAM, AIOps", "Atlassian"],
+                    image: "https://olive-elk-842602.hostingersite.com/avtar.png",
+                  },
                 ],
               },
             ],
           },
           {
-            time: "11:45 AM – 12:00 PM ",
-            title: "Partner Keynote Address",
+            time: "11:30 AM – 11:45 AM ",
+            title: "Inference at the edge",
 
             contentSections: [
-              {
-                type: "description",
-                description: "Inference at the edge",
-              },
               {
                 type: "description",
                 description: "Special Address by Akamai",
@@ -444,7 +451,7 @@ const AGENDA_DATA: DayData[] = [
                   {
                     name: "Jay Jenkins",
                     role: "",
-                    roleLines: ["Field CTO", "Akamai"],
+                    roleLines: ["Field CTO", "Akamai Cloud"],
                     image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Jay-Jenkins.png",
                   },
                 ],
@@ -452,9 +459,13 @@ const AGENDA_DATA: DayData[] = [
             ],
           },
           {
-            time: "12:00 PM – 12:45 PM",
-            title: "Session 2: Agents at Work: From Pilot to Production",
+            time: "11:45 AM – 12:30 PM",
+            title: "Session 2:",
             contentSections: [
+              {
+                type: "description",
+                description: "Agents at Work: From Pilot to Production ",
+              },
               {
                 type: "description",
                 description: "Agentic AI is the most consequential shift in enterprise technology since cloud. The question in 2026 is no longer what it can do, it is whether enterprises have the architecture, governance, and leadership conviction to let it run. This session brings together India's most senior AI and technology leaders from across industries for the most execution-focused conversation of the day. \n The conversation will explore: - Moving agentic AI from pilots to production at enterprise scale  - Building production-grade agents through orchestration, memory and human-in-the-loop design  - Defining ownership and governance for agentic AI across the enterprise  - Scaling real-world use cases across quality, customer service, procurement, fraud and supply chains  - Measuring agentic AI ROI through cycle time, error reduction and workforce leverage  - Building leadership conviction, cross-functional alignment and workforce readiness for autonomous AI ",
@@ -464,7 +475,7 @@ const AGENDA_DATA: DayData[] = [
                 title: "Moderator",
                 speakers: [
                   {
-                    name: "Sundar Ram Partner",
+                    name: "Sundar Ram",
                     role: "",
                     roleLines: ["Partner & Leader – Cloud Engineering and Data Analytics", "PwC India"],
                     image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Sundar-Ram-Partner.png",
@@ -502,7 +513,7 @@ const AGENDA_DATA: DayData[] = [
                   {
                     name: "Ashu Gupta",
                     role: "",
-                    roleLines: ["Senior Director – Digital & AI", "(Group CDO)- Jubilant Pharmova"],
+                    roleLines: ["Senior Director – Digital & AI (Group CDO)", "Jubilant Pharmova"],
                     image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Ashu-Gupta.png",
                   },
                   {
@@ -516,10 +527,14 @@ const AGENDA_DATA: DayData[] = [
             ],
           },
           {
-            time: "12:45 PM – 01:15 PM ",
+            time: "12:30 PM – 01:00 PM ",
             title:
-              "Session 3: Fireside Chat The CEO x CIO Dialogue: When the Machine Takes the Wheel",
+              "Session 3: Fireside Chat ",
             contentSections: [
+              {
+                type: "description",
+                description: "The CEO x CIO Dialogue: When the Machine Takes the Wheel",
+              },
               {
                 type: "description",
                 description: "The most honest conversation of the day. A CEO and a CIO, unscripted, sitting across from each other, on what building an autonomous enterprise actually feels like from the inside. The governance moments that tested everything. The board conversations that changed the mandate. The architectural bets that defined where the enterprise stands today. - How the CEO-CIO relationship permanently changes when AI systems make decisions that used to require a committee - Governing AI that moves faster than your audit cycle, and what happens when it does not - The uncomfortable moment most enterprises discover they are not as AI-ready as they thought - The one structural decision each leader would reverse, knowing everything they now know ",
@@ -545,10 +560,14 @@ const AGENDA_DATA: DayData[] = [
             ],
           },
           {
-            time: "01:15 PM – 02:00 PM ",
+            time: "01:00 PM – 01:45 PM ",
             title:
-              "Session 4: Data as Destiny: Building the Foundation Autonomous AI Runs On",
+              "Session 4: ",
             contentSections: [
+              {
+                type: "description",
+                description: "Data as Destiny: Building the Foundation Autonomous AI Runs On ",
+              },
               {
                 type: "description",
                 description: "The most sophisticated AI model cannot outperform the data that feeds it. This panel brings together India's most senior data and AI leaders from across the country's most data-intensive sectors for a session on what it actually takes to build data infrastructure that can carry the weight of autonomous AI. - Lakehouse architecture, federated platforms and unified data fabrics replacing legacy warehouses - The India Stack advantage: DPI, Account Aggregator and ONDC reshaping enterprise data access - Turning data governance into a competitive advantage for faster, more confident AI deployment - Strengthening observability, lineage and explainability for boards, regulators and risk teams - Building AI-ready data infrastructure across manufacturing, pharma and supply chains - Making data ownership a shared, cross-functional responsibility for autonomous AI ",
@@ -598,18 +617,15 @@ const AGENDA_DATA: DayData[] = [
             ],
           },
           {
-            time: "02:00 PM – 02:45 PM",
+            time: "01:45 PM – 02:30 PM",
             title: "Networking Lunch ",
             description:
               "Open networking. Sponsor exhibition and engagement zone active.",
           },
           {
-            time: "02:45 PM – 03:45 PM",
-            section: "Parallel Tracks — Post Lunch (2:45 PM – 3:45 PM)",
+            time: "02:30 PM – 03:45 PM",
+            section: "Parallel Tracks — Post Lunch (2:30 PM – 3:45 PM)",
             title: "Track 1: AI Security ",
-
-
-
             contentSections: [
               {
                 type: "description",
@@ -617,23 +633,23 @@ const AGENDA_DATA: DayData[] = [
               },
               {
                 type: "description",
-                description:"The dedicated AI security, governance, and trust track, where the enterprises deploying AI at scale are being forced to confront a hard truth: innovation without trust does not survive contact with the boardroom, the regulator, or the customer. This track brings together India's most senior CISOs, Heads of AI Governance, Chief Risk Officers, and security architects for a practitioner-level deep dive on what it takes to make enterprise AI safe, defensible, and durable in 2026. - Treating agent access as the new privileged access - Building AI inventories across models, datasets, APIs, agents and vector databases - Moving from responsible AI principles to enforceable runtime guardrails and continuous testing - Managing parallel AI compliance requirements across regulators and sectors - Aligning the board on acceptable AI risk and making security a business enabler - Building trust infrastructure through audit trails,access governance and zero-trust agents \n Keynote Address",
+                description:"The dedicated AI security, governance, and trust track, where the enterprises deploying AI at scale are being forced to confront a hard truth: innovation without trust does not survive contact with the boardroom, the regulator, or the customer. This track brings together India's most senior CISOs, Heads of AI Governance, Chief Risk Officers, and security architects for a practitioner-level deep dive on what it takes to make enterprise AI safe, defensible, and durable in 2026. - Treating agent access as the new privileged access - Building AI inventories across models, datasets, APIs, agents and vector databases - Moving from responsible AI principles to enforceable runtime guardrails and continuous testing - Managing parallel AI compliance requirements across regulators and sectors - Aligning the board on acceptable AI risk and making security a business enabler - Building trust infrastructure through audit trails,access governance and zero-trust agents \n Keynote Address ",
               },
               {
                 type: "speakers",
-                title: "Speaker",
+                title: "Speaker: (10 Mins)",
                 speakers: [
                   {
                     name: "Mansi Thapar",
                     role: "",
-                    roleLines: ["Global Head - Cyber Security & Infra", "Apollo Tyres  (10 Mins) "],
+                    roleLines: ["Global Head - Cyber Security & Infra", "Apollo Tyres"],
                     image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Mansi-Thapar.png",
                   },
                 ],
               },
               {
                 type: "speakers",
-                title: "Moderator",
+                title: "Moderator:",
                 speakers: [
                   {
                     name: "Saurav Jain",
@@ -645,8 +661,14 @@ const AGENDA_DATA: DayData[] = [
               },
               {
                 type: "speakers",
-                title: "Panel Speakers",
+                title: "Panel Speakers:",
                 speakers: [
+                  {
+                    name: "Dr. Uttam Kumar",
+                    role: "",
+                    roleLines: ["CISO", "Tata Digital"],
+                    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Faizul-Mufti.png",
+                  },
                   {
                     name: "Faizul Mufti",
                     role: "",
@@ -670,24 +692,46 @@ const AGENDA_DATA: DayData[] = [
             ],
           },
           {
-            time: "02:45 PM  – 03:45 PM",
+            time: "02:30 PM  – 03:45 PM",
             title: "Track 2: Autonomous Industry",
-            description:
-              "Manufacturing • Robotics • Industrial AI \n The Autonomous Factory: Where Agentic AI, Robotics, and Industrial Intelligence Are Rewriting How India Makes Things \n\n The dedicated autonomous industry track, and the most operationally grounded conversation of the day. India’s manufacturing sector is undergoing its most consequential transformation in a generation, moving from cost-led production to intelligence-led manufacturing. Agentic AI, advanced robotics, digital twins, and industrial IoT are converging to create factories where machines can plan, coordinate, and execute autonomously. This track brings together senior technology, AI, engineering, and operations leaders from enterprise manufacturing industry sectors , and industrial automation. - From automation to autonomy: intelligent production systems that adapt with less retooling - Physical AI on the factory floor: cloud robotics, software-defined automation and intelligent systems - Predictive maintenance and quality inspection: scaling proven AI use cases beyond pilots - Digital twins as live operational intelligence: optimising energy, output and quality in real time - AI-driven supply chain orchestration: autonomous forecasting, procurement and logistics - PLI-scheme readiness: using AI-driven process control to strengthen manufacturing competitiveness - The workforce shift: managing the human impact as AI takes on repetitive decisions \n Speakers:",
-
             contentSections: [
               {
                 type: "description",
-                description: "Manufacturing • Robotics • Industrial AI The Autonomous Factory: Where Agentic AI, Robotics, and Industrial Intelligence Are Rewriting How India Makes Things",
-              },
-              {
-                type: "description",
-                description: "The dedicated autonomous industry track, and the most operationally grounded conversation of the day. India’s manufacturing sector is undergoing its most consequential transformation in a generation, moving from cost-led production to intelligence-led manufacturing. Agentic AI, advanced robotics, digital twins, and industrial IoT are converging to create factories where machines can plan, coordinate, and execute autonomously. This track brings together senior technology, AI, engineering, and operations leaders from enterprise manufacturing industry sectors , and industrial automation. - From automation to autonomy: intelligent production systems that adapt with less retooling - Physical AI on the factory floor: cloud robotics, software-defined automation and intelligent systems - Predictive maintenance and quality inspection: scaling proven AI use cases beyond pilots - Digital twins as live operational intelligence: optimising energy, output and quality in real time - AI-driven supply chain orchestration: autonomous forecasting, procurement and logistics - PLI-scheme readiness: using AI-driven process control to strengthen manufacturing competitiveness - The workforce shift: managing the human impact as AI takes on repetitive decisions ",
+                description: "Manufacturing • Robotics • Industrial AI \n The Autonomous Factory: Where Agentic AI, Robotics, and Industrial Intelligence Are Rewriting How India Makes Things",
               },
               {
                 type: "description",
                 title: "",
-                description: "Special Address: - Rajal Bhatt, Director, AI Facility Management, Techseria (10 Mins) - Harsh Vardhan, Global Head, Digital Innovation, Apollo Tyres (10 Mins) ",
+                description: "The dedicated autonomous industry track, and the most operationally grounded conversation of the day. India’s manufacturing sector is undergoing its most consequential transformation in a generation, moving from cost-led production to intelligence-led manufacturing. Agentic AI, advanced robotics, digital twins, and industrial IoT are converging to create factories where machines can plan, coordinate, and execute autonomously. This track brings together senior technology, AI, engineering, and operations leaders from enterprise manufacturing industry sectors, and industrial automation. - From automation to autonomy: intelligent production systems that adapt with less retooling  - Physical AI on the factory floor: cloud robotics, software-defined automation and intelligent systems  - Predictive maintenance and quality inspection: scaling proven AI use cases beyond pilots  - Digital twins as live operational intelligence: optimising energy, output and quality in real time  - AI-driven supply chain orchestration: autonomous forecasting, procurement and logistics  - PLI-scheme readiness: using AI-driven process control to strengthen manufacturing competitiveness  - The workforce shift: managing the human impact as AI takes on repetitive decisions \n Special Addresses: \n The Autonomous Factory: Starts with the Next Decision \n ",
+              },
+              {
+                type: "speakers",
+                title: "Speaker: (15 Mins)",
+                speakers: [
+                  {
+                    name: "Rajal Bhatt",
+                    role: "",
+                    roleLines: ["Director- AI Facility Management ", "Techseria"],
+                    image: "https://olive-elk-842602.hostingersite.com/avtar.png",
+                  },
+                ],
+              },
+              {
+                type: "description",
+                title: "",
+                description: "The Autonomous Factory: Where Agentic AI, Robotics, and Industrial Intelligence Are Rewriting How India Makes Things ",
+              },
+              {
+                type: "speakers",
+                title: "Speakers: (10 Mins)",
+                speakers: [
+                  {
+                    name: "Harsh Vardhan",
+                    role: "",
+                    roleLines: ["Global Head - Digital Innovation", "Apollo Tyres"],
+                    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Harsh-Vardhan.png",
+                  },
+                ],
               },
               {
                 type: "speakers",
@@ -696,25 +740,25 @@ const AGENDA_DATA: DayData[] = [
                   {
                     name: "Vineet Shukla",
                     role: "",
-                    roleLines: ["AI Transformation Leader", ""],
+                    roleLines: ["Founder", "Wayam AI"],
                     image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Vineet-Shukla.png",
                   },
                 ],
               },
               {
                 type: "speakers",
-                title: "Panel Speakers:",
+                title: "Panel Speakers::",
                 speakers: [
                   {
                     name: "Swastika Johorey",
                     role: "",
-                    roleLines: ["CDO", "Varun Beverages"],
+                    roleLines: ["CDO", "Varun Beverage"],
                     image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Swastika-Johorey.png",
                   },
                   {
                     name: "Sivakumar Selva Ganapathy",
                     role: "",
-                    roleLines: ["Country Head, Vice President – India Digital/IT, Board Member", "Johnson Controls GCC"],
+                    roleLines: ["Country Head, Vice President – India Digital/IT, Board Member", "Johnson Controls GCC "],
                     image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Sivakumar-Selva-Ganapathy.png",
                   },
                   {
@@ -726,7 +770,7 @@ const AGENDA_DATA: DayData[] = [
                   {
                     name: "Rishi Jain",
                     role: "",
-                    roleLines: ["Enterprise AI & Digital Transformation Leader", "Adani Group"],
+                    roleLines: ["Enterprise AI & Digital Transformation Leader", "Adani Group "],
                     image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Rishi-Jain.png",
                   },
                 ],
@@ -734,9 +778,8 @@ const AGENDA_DATA: DayData[] = [
             ],
           },
           {
-            time: "02:45 PM – 03:45 PM",
+            time: "02:30 PM – 03:45 PM",
             title: "Track 3: Enterprise AI in Action",
-            
             contentSections: [
               {
                 type: "description",
@@ -744,20 +787,47 @@ const AGENDA_DATA: DayData[] = [
               },
               {
                 type: "description",
-                description: "The dedicated enterprise AI in action track, where the theoretical becomes operational. 79% of enterprises say AI agents are already being adopted; 66% report measurable productivity gains. Yet 88% of agent pilots never reach production. This track brings together the enterprise technology, AI, and business leaders who have crossed that gap, deploying agents that are actually shipping work across customer service, finance, procurement, engineering, and internal operations. Practical, in-production, with real ROI data. - Proven ROI zones: customer service, finance, document processing, engineering and internal operations  - Multi-agent orchestration: architecture, memory and hand-offs for production-scale deployments  - The observability mandate: tracing, cost, quality and human feedback across agent workflows  - From workflows to agent-native design: redesigning processes around agent capabilities  - Measuring agentic AI ROI: cycle time, error reduction and workforce leverage  -  Choosing enterprise agent platforms: application-layer and infrastructure-layer approaches  - Governance before scale: agent registries, least privilege access and human-in-the-loop controls ",
+                description: "The dedicated enterprise AI in action track, where the theoretical becomes operational. 79% of enterprises say AI agents are already being adopted; 66% report measurable productivity gains. Yet 88% of agent pilots never reach production. This track brings together the enterprise technology, AI, and business leaders who have crossed that gap, deploying agents that are actually shipping work across customer service, finance, procurement, engineering, and internal operations. Practical, in-production, with real ROI data. - Proven ROI zones: customer service, finance, document processing, engineering and internal operations  - Multi-agent orchestration: architecture, memory and hand-offs for production-scale deployments  - The observability mandate: tracing, cost, quality and human feedback across agent workflows  - From workflows to agent-native design: redesigning processes around agent capabilities  - Measuring agentic AI ROI: cycle time, error reduction and workforce leverage  - Choosing enterprise agent platforms: application-layer and infrastructure-layer approaches  - Governance before scale: agent registries, least privilege access and human-in-the-loop controls ",
               },
               {
                 type: "description",
-                description: "Special Address by Salesforce (10 Mins) ",
+                description: "Special Address (10 Mins) ",
+              },
+              {
+                type: "description",
+                description: "Agents in Production: How Enterprise AI Is Rewiring Work, Not Just Augmenting It (15 Mins) ",
               },
               {
                 type: "speakers",
                 title: "Special Address Speaker:",
                 speakers: [
                   {
-                    name: "Priyanka Sehgal",
+                    name: "Rahul Gupta",
                     role: "",
-                    roleLines: ["Director, Solution Engineering - Manufacturing & Energy", "Salesforce"],
+                    roleLines: ["Distinguished, Enterprise Architect", "Salesforce"],
+                    image: "https://olive-elk-842602.hostingersite.com/avtar.png",
+                  },
+                ],
+              },
+              {
+                type: "description",
+                title: "Special Address (15 Mins)",
+                description: "Fueling AI with the Right Data: The Fabric Advantage",
+              },
+              {
+                type: "speakers",
+                title: "Special Address Speaker: ",
+                speakers: [
+                  {
+                    name: "Tejaswini Nayak",
+                    role: "",
+                    roleLines: ["Cloud Solution Architect (Data and AI Transformation)", "Microsoft"],
+                    image: "https://olive-elk-842602.hostingersite.com/avtar.png",
+                  },
+                  {
+                    name: "Kirti Sanglikar",
+                    role: "",
+                    roleLines: ["Associate Vice President – Strategic Alliances", "Netscribes"],
                     image: "https://olive-elk-842602.hostingersite.com/avtar.png",
                   },
                 ],
@@ -770,7 +840,7 @@ const AGENDA_DATA: DayData[] = [
                     name: "Ashish Rathi Partner",
                     role: "",
                     roleLines: ["AI Architecture and Engineering", "KPMG in India"],
-                    image: "https://olive-elk-842602.hostingersite.com/avtar.png",
+                    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Ashish-Rathi.png",
                   },
                 ],
               },
@@ -781,7 +851,7 @@ const AGENDA_DATA: DayData[] = [
                   {
                     name: "Praful Poddar",
                     role: "",
-                    roleLines: ["CPO", "Shiprocket"],
+                    roleLines: ["Chief Product Officer", "Shiprocket"],
                     image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Praful-Poddar.png",
                   },
                   {
@@ -797,16 +867,20 @@ const AGENDA_DATA: DayData[] = [
                     image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Madhav-Sharma.png",
                   },
                   {
-                    name: "Priyanka Sehgal",
+                    name: "Dr. Kevika Singla",
                     role: "",
-                    roleLines: ["Director, Solution Engineering - Manufacturing & Energy", "Salesforce"],
+                    roleLines: ["Director AI & Digital Transformation", "Natwest Group"],
+                    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Kevika-Singla.png",
+                  },
+                  {
+                    name: "Rahul Gupta",
+                    role: "",
+                    roleLines: ["Distinguished, Enterprise Architect", "Salesforce"],
                     image: "https://olive-elk-842602.hostingersite.com/avtar.png",
                   },
                 ],
               },
             ],
-
-
           },
           {
             time: "03:45 PM – 03:55 PM",
@@ -827,16 +901,30 @@ const AGENDA_DATA: DayData[] = [
                 type: "description",
                 description: "Special Address by Cohesity",
               },
+              {
+                type: "speakers",
+                speakers: [
+                  {
+                    name: "Ankur Raina",
+                    role: "",
+                    roleLines: ["Staff Product Manager", "Cohesity"],
+                    image: "https://olive-elk-842602.hostingersite.com/avtar.png",
+                  },
+                ],
+              },
             ],
           },
           {
             time: "04:10 PM – 04:55 PM",
-            title:"Session 5: Securing the Autonomous Enterprise: When AI Becomes the Attack Surface",
-
+            title:"Session 5:",
             contentSections: [
               {
                 type: "description",
-                description: "As AI agents move from assistants to autonomous actors across enterprise workflows, the attack surface expands in ways traditional security architecture was not built to handle. Simultaneously, AI-native security is becoming the only viable defence against AI-powered adversaries. India's most senior CISOs across sectors. - Live AI threats: model poisoning, prompt injection, adversarial inputs, shadow AI and LLM-driven data exfiltration  - Securing the connected factory: protecting OT/IT convergence as AI expands the industrial attack surface  - AI-native threat detection: autonomous incident response at the speed of AI-powered attacks, with human oversight - Zero-trust for AI agents: model access governance and AI-specific audit trails - Preparing for AI compliance: how CISOs are shaping security and compliance investments for the AI era ",
+                description: "Securing the Autonomous Enterprise: When AI Becomes the Attack Surface ",
+              },
+              {
+                type: "description",
+                description: "As AI agents move from assistants to autonomous actors across enterprise workflows, the attack surface expands in ways traditional security architecture was not built to handle. Simultaneously, AI-native security is becoming the only viable defence against AI-powered adversaries. India's most senior CISOs across sectors. - Live AI threats: model poisoning, prompt injection, adversarial inputs, shadow AI and LLM-driven data exfiltration  - Securing the connected factory: protecting OT/IT convergence as AI expands the industrial attack surface  - AI-native threat detection: autonomous incident response at the speed of AI-powered attacks, with human oversight  - Zero-trust for AI agents: model access governance and AI-specific audit trails  - Preparing for AI compliance: how CISOs are shaping security and compliance investments for the AI era ",
               },
               {
                 type: "speakers",
@@ -875,14 +963,8 @@ const AGENDA_DATA: DayData[] = [
                   {
                     name: "Shivkumar Pandey",
                     role: "",
-                    roleLines: ["GCISO", "Adani Group "],
+                    roleLines: ["Chief Information Security Officer", "Adani Group "],
                     image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Shivkumar-Pandey.png",
-                  },
-                  {
-                    name: "Akash Singh",
-                    role: "",
-                    roleLines: ["CISO", "JK Cement"],
-                    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Akash-Singh.png",
                   },
                 ],
               },
@@ -898,7 +980,7 @@ const AGENDA_DATA: DayData[] = [
               },
               {
                 type: "description",
-                description: "The closing session of the 8th Edition, and the most forward-looking. Leaders from the major enterprise industry sectors in one room for a candid conversation that converges the day's insights into a declaration. - The frontier of enterprise AI in India: sectors and organisations pushing the boundaries - AI ambition vs. architecture: what the gap looks like inside enterprises today - Decisions with hindsight: the one structural AI decision leaders would make differently - Leadership responsibility: shaping how India’s enterprises deploy, govern and trust AI ",
+                description: "The closing session of the 8th Edition, and the most forward-looking. Leaders from the major enterprise industry sectors in one room for a candid conversation that converges the day's insights into a declaration. - The frontier of enterprise AI in India: sectors and organisations pushing the boundaries  - AI ambition vs. architecture: what the gap looks like inside enterprises today  - Decisions with hindsight: the one structural AI decision leaders would make differently  - Leadership responsibility: shaping how India’s enterprises deploy, govern and trust AI  ",
               },
               {
                 type: "speakers",
@@ -929,16 +1011,16 @@ const AGENDA_DATA: DayData[] = [
                     image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Deepinder-Singh-Sethi.png",
                   },
                   {
-                    name: "Himanshu Pant",
+                    name: "Manish Panjwani",
                     role: "",
-                    roleLines: ["Group Head AI", "RPSG Group"],
-                    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Himanshu.png",
+                    roleLines: ["CTO", "Avis India"],
+                    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Manish-Panjwani.png",
                   },
                   {
-                    name: "Namrita Mahindro",
+                    name: "Pradeep Kumar",
                     role: "",
-                    roleLines: ["Chief Digital & Information Officer", "Lumax World"],
-                    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Namrita-Mahindro.png",
+                    roleLines: ["Chief Digital Officer", "Medanta"],
+                    image: "https://olive-elk-842602.hostingersite.com/avtar.png",
                   },
                 ],
               },
@@ -948,7 +1030,24 @@ const AGENDA_DATA: DayData[] = [
             time: "05:40 PM – 05:55 PM ",
             section: "Close of Day ",
             title: "Closing Address & Vote of Thanks",
-            description: "Closing address by The Guild and Guild Live. Acknowledgement of partners, speakers, and delegates. Lucky Draw prize reveal.",
+            contentSections: [
+              {
+                type: "description",
+                description: "Closing address by The Guild and Guild Live. Acknowledgement of partners, speakers, and delegates. Lucky Draw prize reveal. ",
+              },
+              {
+                type: "speakers",
+                title: "Speakers:",
+                speakers: [
+                  {
+                    name: "Anushruti Singh",
+                    role: "",
+                    roleLines: ["Associate Editor", "The Guild"],
+                    image: "https://olive-elk-842602.hostingersite.com/avtar.png",
+                  },
+                ],
+              },
+            ],
           },
           {
             time: "05:55 PM onwards ",
@@ -958,7 +1057,7 @@ const AGENDA_DATA: DayData[] = [
           {
             time: "Evening — By Invitation Only",
             title: "AI Leadership Exchange | Gala Dinner",
-            description: "An exclusive CXO sundowner for a select group of technology leaders. Cocktails, keynote, fireside conversation, and a chef-curated dining experience. \n Brought to you by The Guild & Atlassian",
+            description: "An exclusive CXO sundowner for a select group of technology leaders. Cocktails, fireside conversation, and a chef-curated dining experience. \n Brought to you by The Guild & Atlassian ",
           },
         ],
       },

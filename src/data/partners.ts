@@ -25,7 +25,7 @@ export const partners = [
     alt: "Mira",
   },
   {
-    title: "ASSOCIATE PARTNERS",
+    title: "ASSOCIATE PARTNER",
     image: "https://olive-elk-842602.hostingersite.com/gurugram/partners/Microsoft-Savex-netscribes-g.png",
     alt: "Microsoft-Savex-Netscribes",
   },
