@@ -337,14 +337,6 @@ export const speakers = [
     linkedin: "https://www.linkedin.com/in/ayushg11/",
   },
   // {
-  //   name: "Atishay Jain",
-  //   role: "Partner – Cybersecurity, Risk and AI Governance, ",
-  //   company: "KPMG in India",
-  //   description: "",
-  //   image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Atishay-Jain.png",
-  //   linkedin: "#",
-  // },
-  // {
   //   name: "Sumit Sharma",
   //   role: "Partner, Responsible AI, ",
   //   company: "KPMG in India",
