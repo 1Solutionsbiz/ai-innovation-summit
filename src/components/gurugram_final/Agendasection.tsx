@@ -636,10 +636,10 @@ const AGENDA_DATA: DayData[] = [
                 title: "Moderator",
                 speakers: [
                   {
-                    name: "Sumit Sharma",
+                    name: "Saurav Jain",
                     role: "",
-                    roleLines: ["Partner, Responsible AI", "KPMG in India "],
-                    image: "https://olive-elk-842602.hostingersite.com/avtar.png",
+                    roleLines: ["Director", "KPMG "],
+                    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Saurav-Jain.png",
                   },
                 ],
               },
