@@ -24,5 +24,15 @@ export const partners = [
     image: "https://olive-elk-842602.hostingersite.com/gurugram/partners/Mira.png",
     alt: "Mira",
   },
+  {
+    title: "ASSOCIATE PARTNERs",
+    image: "https://olive-elk-842602.hostingersite.com/gurugram/partners/Microsoft-Savex-netscribes-g.png",
+    alt: "Microsoft-Savex-Netscribes",
+  },
+  {
+    title: "EXHIBITOR PARTNER",
+    image: "https://olive-elk-842602.hostingersite.com/gurugram/partners/Infobip.png",
+    alt: "Infobip",
+  },
   // Naya partner yahan add karo, dono jagah dikhega
 ];

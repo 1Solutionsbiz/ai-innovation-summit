@@ -1790,7 +1790,7 @@
 /* ---------- Base (Desktop) ---------- */
 .sticky-partners-bar {
   position: fixed;
-  left: 10%;
+  left: 00%;
   right: 0;
   bottom: 0;
   z-index: 999;
@@ -1798,7 +1798,7 @@
   border-top: 1px solid #ddd;
   box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.08);
   padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
-  width: 80%;
+  width: 100%;
   border-radius: 50px;
 }
 
@@ -1815,7 +1815,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 40px;
+  gap: 30px;
 }
 
 /* Desktop pe clone chhupa hua, aur last divider bhi nahi dikhega */
@@ -1872,10 +1872,23 @@
 }
 
 
-
-
-
-
+.Microsoft-Savex-Netscribes-guru26-image{
+  width: 300px !important;
+  max-width: 300px !important;
+}
+.Microsoft-Savex-Netscribes-guru26-sticky{
+    height: 50px !important;
+    width: 160px !important;
+}
+.Infobip-guru26-image{
+  width: 150px !important;
+}
+.Infobip-guru26-image{
+  width: 150px !important;
+}
+.Infobip-guru26-sticky{
+  width: 120px !important;
+}
 
 
 
