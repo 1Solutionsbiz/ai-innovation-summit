@@ -1020,7 +1020,7 @@ const AGENDA_DATA: DayData[] = [
                     name: "Pradeep Kumar",
                     role: "",
                     roleLines: ["Chief Digital Officer", "Medanta"],
-                    image: "https://olive-elk-842602.hostingersite.com/avtar.png",
+                    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Pradeep-Kumar-Singh.png",
                   },
                 ],
               },
