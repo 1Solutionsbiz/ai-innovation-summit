@@ -23,6 +23,7 @@ import Footer from "@/components/gurugram_final/Footer";
 
 import StickyPartnersBar from "@/components/gurugram_final/StickyPartnersBar";
 import { BengaluruJune26RegisterForm } from "@/components/BengaluruJune26RegisterForm";
+import RegistrationFormClosedform from "@/components/RegistrationFormClosed";
 
 import "@/styles/gurugram_final.css";
 
@@ -62,7 +63,8 @@ const GurugramEdition2026 = () => {
         <hr />
 
               <section id="delhincrregistrationform" ></section>
-              <BengaluruJune26RegisterForm />
+              {/* <BengaluruJune26RegisterForm /> */}
+              <RegistrationFormClosedform />
 
         <Footer />
 

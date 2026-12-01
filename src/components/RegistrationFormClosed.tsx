@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 const RegistrationFormClosed: React.FC = () => {
   return (
-    <section className="min-h-screen flex items-center justify-center bg-gray-900 text-white px-4">
+    <section className="zindex2 min-h-screen flex items-center justify-center bg-gray-900 text-white px-4">
       <div className="max-w-2xl text-center bg-gray-800 p-10 rounded-2xl shadow-xl">
         
         <h1 className="text-3xl md:text-4xl font-bold mb-4">
@@ -25,6 +25,9 @@ const RegistrationFormClosed: React.FC = () => {
         >
           Go Back to Home
         </Link> */}
+
+
+        
       </div>
     </section>
   );
