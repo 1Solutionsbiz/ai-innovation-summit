@@ -25,12 +25,12 @@ export const partners = [
     alt: "Mira",
   },
   {
-    title: "ASSOCIATE PARTNERs",
+    title: "ASSOCIATE PARTNERS",
     image: "https://olive-elk-842602.hostingersite.com/gurugram/partners/Microsoft-Savex-netscribes-g.png",
     alt: "Microsoft-Savex-Netscribes",
   },
   {
-    title: "EXHIBITOR PARTNER",
+    title: "EXHIBITOR",
     image: "https://olive-elk-842602.hostingersite.com/gurugram/partners/Infobip.png",
     alt: "Infobip",
   },

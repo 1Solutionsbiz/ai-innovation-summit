@@ -267,14 +267,14 @@ const AGENDA_DATA: DayData[] = [
             // ],
           },
           {
-            time: "09:35 AM – 09:45 AM",
+            time: "09:35 AM – 09:40 AM",
             section: "Opening",
             title: "Welcome Address",
             contentSections: [
               {
                 type: "description",
                 description:
-                  "Welcome note by The Guild and Guild Live. Context setting for the day",
+                  "Welcome note by The Guild and Guild Live. Context setting for the day ",
               },
               {
                 type: "speakers",
