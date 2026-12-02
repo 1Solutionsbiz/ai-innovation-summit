@@ -357,7 +357,7 @@ export const speakers = [
     role: "Distinguished, Enterprise Architect, ",
     company: "Salesforce",
     description: "",
-    image: "https://olive-elk-842602.hostingersite.com/avtar.png",
+    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Rahul-Gupta.png",
     linkedin: "#",
   },
   {
