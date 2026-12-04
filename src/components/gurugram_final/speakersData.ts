@@ -418,7 +418,7 @@ export const speakers = [
   },
   {
     name: "Vineet Shukla",
-    role: "AI Transformation Leader, ",
+    role: "AI Transformation Leader",
     company: "",
     description: "",
     image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Vineet-Shukla.png",

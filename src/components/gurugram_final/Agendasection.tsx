@@ -740,7 +740,7 @@ const AGENDA_DATA: DayData[] = [
                   {
                     name: "Vineet Shukla",
                     role: "",
-                    roleLines: ["Founder", "Wayam AI"],
+                    roleLines: ["AI Transformation Leader", ""],
                     image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Vineet-Shukla.png",
                   },
                 ],
