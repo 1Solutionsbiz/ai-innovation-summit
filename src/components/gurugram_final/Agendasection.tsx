@@ -672,7 +672,7 @@ const AGENDA_DATA: DayData[] = [
                     name: "Dr. Uttam Kumar",
                     role: "",
                     roleLines: ["CISO", "Tata Digital"],
-                    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Faizul-Mufti.png",
+                    image: "https://olive-elk-842602.hostingersite.com/gurugram/speakers/Uttam-Kumar.png",
                   },
                   {
                     name: "Faizul Mufti",
