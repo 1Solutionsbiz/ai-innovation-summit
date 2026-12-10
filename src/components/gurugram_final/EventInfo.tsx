@@ -82,14 +82,14 @@ const EventInfo: React.FC = () => {
           <div className="event-info-actions align-items-sec">
             <a
               href="#delhincrregistrationform"
-              className={`width60mp cta-btn-mob event-info-btn-primary btn-bg partners-reveal-up ${sectionVisible ? "is-visible" : ""}`}
+              className={`btnheight38i width60mp cta-btn-mob event-info-btn-primary btn-bg partners-reveal-up ${sectionVisible ? "is-visible" : ""}`}
               style={{ animationDelay: upDelay(2, 4) }}
             >
               Register Interest
             </a>
             <a
               href="/partner-form"
-              className={`width60mp cta-btn-mob event-info-btn-secondary btn-bg-hover partners-reveal-up ${sectionVisible ? "is-visible" : ""}`}
+              className={`btnheight38i width60mp cta-btn-mob event-info-btn-secondary btn-bg-hover partners-reveal-up ${sectionVisible ? "is-visible" : ""}`}
               style={{ animationDelay: upDelay(3, 4) }}
             >
               Explore Partnership

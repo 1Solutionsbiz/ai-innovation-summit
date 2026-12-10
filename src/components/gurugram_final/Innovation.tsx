@@ -137,7 +137,7 @@ const InnovationSection = () => {
             <button
               type="button"
               onClick={() => setIsOperatingModelOpen(true)}
-              className={`cta-btn-mob innovation-know-more mt-5 partners-reveal-up ${sectionVisible ? "is-visible" : ""}`}
+              className={`btnheight38io cta-btn-mob innovation-know-more mt-5 partners-reveal-up  ${sectionVisible ? "is-visible" : ""}`}
               style={{ animationDelay: textDelay(4, 5) }}
             >
               Know More
@@ -266,7 +266,6 @@ const InnovationSection = () => {
           align-items: center;
           justify-content: center;
           min-width: 180px;
-          height: 48px;
           padding: 0 28px;
           border: 1.5px solid transparent;
           border-radius: 999px;
@@ -287,7 +286,6 @@ const InnovationSection = () => {
 
           .innovation-know-more {
             min-width: 160px;
-            height: 44px;
             padding: 0 22px;
             font-size: 16px;
           }

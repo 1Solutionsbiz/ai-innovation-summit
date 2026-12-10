@@ -1618,7 +1618,7 @@ const FeaturedSpeakers = () => {
                 target="_blank"
                 href="delhi-gurugram_edition-26-speakers"
                 type="button"
-                className={`mobsection-only cta-btn-mob view-all-speakers cta-btn-mob inline-block mt-8 sm:mt-14 partners-reveal-up ${isVisible ? "is-visible" : ""}`}
+                className={`btnheight38i mobsection-only cta-btn-mob view-all-speakers cta-btn-mob inline-block mt-8 sm:mt-14 partners-reveal-up ${isVisible ? "is-visible" : ""}`}
                 style={{ animationDelay: upDelay(2, 3) }}
               >
                 View all speakers

@@ -83,7 +83,7 @@ const LeadersNumbers = () => {
 
           <a
             href="#delhincrregistrationform"
-            className={`cta-btn-mob leaders-btn btn-bg partners-reveal-up ${sectionVisible ? "is-visible" : ""}`}
+            className={`btnheight38i cta-btn-mob leaders-btn btn-bg partners-reveal-up ${sectionVisible ? "is-visible" : ""}`}
             style={{ animationDelay: upDelay(4, 5) }}
           >
             Register Interest

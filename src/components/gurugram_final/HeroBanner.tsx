@@ -158,14 +158,14 @@ const HeroBanner = () => {
             <div className="mt-10 mmt-10 flex flex-wrap items-center gap-5 justify-content-sec">
               <a
                 href="#delhincrregistrationform"
-                className={`inline-flex items-center rounded-full font-semibold px-5 py-2 md:px-7 md:py-3 text-sm md:text-base hover:scale-105 transition-transform duration-300 shadow-lg btn-bg partners-reveal-up ${isVisible ? "is-visible" : ""}`}
+                className={`btnheight38i inline-flex items-center rounded-full font-semibold px-5 py-2 md:px-7 md:py-3 text-sm md:text-base hover:scale-105 transition-transform duration-300 shadow-lg btn-bg partners-reveal-up ${isVisible ? "is-visible" : ""}`}
                 style={{ animationDelay: heroDelay(3, 5) }}
               >
                 Register Interest
               </a>
               <a
                 href="/partner-form"
-                className={`inline-flex items-center rounded-full font-semibold px-5 py-2 md:px-7 md:py-3 text-sm md:text-base hover:scale-105 transition-transform duration-300 shadow-lg btn-bg-hover partners-reveal-up ${isVisible ? "is-visible" : ""}`}
+                className={`btnheight38i inline-flex items-center rounded-full font-semibold px-5 py-2 md:px-7 md:py-3 text-sm md:text-base hover:scale-105 transition-transform duration-300 shadow-lg btn-bg-hover partners-reveal-up ${isVisible ? "is-visible" : ""}`}
                 style={{ animationDelay: heroDelay(4, 5) }}
               >
                 Explore Partnership

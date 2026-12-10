@@ -361,7 +361,7 @@ const FeaturedSpeakers = () => {
               <a href="delhi-gurugram_edition-26-speakers"
                 type="button"
                 target="_blank"
-                className={`desksection-only fallspe view-all-speakers inline-block partners-reveal-up ${sectionVisible ? "is-visible" : ""}`}
+                className={`desksection-only fallspe view-all-speakers inline-block partners-reveal-up btnheight38i ${sectionVisible ? "is-visible" : ""}`}
                 style={{ animationDelay: upDelay(3, 4) }}
               >
                 View all speakers
@@ -741,7 +741,7 @@ const FeaturedSpeakers = () => {
                   <a href="delhi-gurugram_edition-26-speakers"
                     type="button"
                     target="_blank"
-                    className={`mobsection-only cta-btn-mob view-all-speakers inline-block partners-reveal-up ${sectionVisible ? "is-visible" : ""}`}
+                    className={`btnheight38i mobsection-only cta-btn-mob view-all-speakers inline-block partners-reveal-up ${sectionVisible ? "is-visible" : ""}`}
                     style={{ animationDelay: upDelay(3, 4) }}
                   >
                     View all speakers

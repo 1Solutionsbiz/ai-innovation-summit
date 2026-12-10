@@ -131,7 +131,7 @@ const PartnersSection = () => {
           <a
             href="partner-form"
             target="_blank"
-            className={`cta-btn-mob partners-btn mt-8 partners-reveal-up inline-block ${sectionVisible ? "is-visible" : ""}`}
+            className={`btnheight38i cta-btn-mob partners-btn mt-8 partners-reveal-up inline-block ${sectionVisible ? "is-visible" : ""}`}
             style={{ animationDelay: delayFor(5, 6) }}
           >
             Become a Partner

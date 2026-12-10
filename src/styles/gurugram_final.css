@@ -1388,6 +1388,16 @@
 
 
 
+  .btnheight38i{
+    height: 38px !important;
+    display: flex;
+    align-items: center !important;
+    align-content: center !important;
+  }
+  .btnheight38io{
+    height: 38px !important;
+  }
+
 
 
 
@@ -1714,13 +1724,12 @@
   }
   .cta-btn-mob{
     font-size: 14px !important;
-    padding: 8px 20px !important;
+    padding: 7px 20px !important;
     font-weight: 600 !important;
   }
 
   .innovation-know-more {
     min-width: 160px !important;
-    height: 40px !important;
   }
 
   .speaker-event-selector{
