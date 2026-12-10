@@ -67,6 +67,8 @@ const GurugramEdition2026 = () => {
               <RegistrationFormClosedform />
 
         <Footer />
+        <section className="homeftrsec" ></section>
+              
 
           {/* <h1>Delhi Gurugram Edition 2026</h1> */}
       </div>

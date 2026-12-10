@@ -62,8 +62,7 @@ const OperatingModel = ({ showCta = true }: OperatingModelProps) => {
                   text-[17px]
                   sm:text-[28px]
                   md:text-[34px]
-                  xl:text-[22px]
-                  leading-[0.94] ${isVisible ? "is-visible" : ""}`}
+                  xl:text-[22px] ${isVisible ? "is-visible" : ""}`}
           style={{ animationDelay: delayFor(0) }}
         >
           AI is no longer an experimentation agenda. It is becoming an operating model.

@@ -14,7 +14,7 @@ const placeholderLogos = [
 ];
 
 // Scroll speed in seconds — lower number = faster scroll, higher = slower.
-const SCROLL_DURATION_SECONDS = 20;
+const SCROLL_DURATION_SECONDS = 10;
 
 const Sponsors = () => {
   const sectionRef = useRef<HTMLElement>(null);
