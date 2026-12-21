@@ -249,7 +249,7 @@ export const speakers = [
     linkedin: "#",
   },
   {
-    name: "Sundar Ram Partner",
+    name: "Sundar Ram",
     role: "Partner & Leader – Cloud Engineering and Data Analytics, ",
     company: "PwC India",
     description: "",
