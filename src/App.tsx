@@ -22,6 +22,11 @@ import NotFound from "./pages/NotFound";
 const WatchOnDemand = lazy(() => import("./pages/WatchOnDemand"));
 import ScrollManager from "./components/ScrollManager";
 
+import AdminLogin from "./pages/Admin/Login";
+import AdminRegistrations from "./pages/Admin/Registrations";
+import AdminProtectedRoute from "./components/AdminProtectedRoute";
+import AdminDashboard from "./pages/Admin/Dashboard";
+import AdminLayout from "./components/AdminLayout";
 
 
 const GurugramEdition = lazy(() => import("./components/Edition/GurugramEdition"));
@@ -32,6 +37,7 @@ const BangaloreEdition = lazy(() => import("./pages/BangaloreEdition"));
 const DelhiEdition26 = lazy(() => import("./pages/DelhiEdition26"));
 const BengaluruEdition26 = lazy(() => import("./pages/BengaluruEdition26"));
 
+const SinghaniyaTest = lazy(() => import("./pages/SinghaniyaTest"));
 
 const AboutUs = lazy(() => import("@/pages/AboutUs"));
 const Faq = lazy(() => import("@/pages/Faq"));
@@ -67,7 +73,7 @@ const App: React.FC = () => (
         <SEO />
         <ScrollManager />
   
-        {/* Homepage (with the registration form) stays in the main bundle;
+        {/* Homepage (with the registration form) stays in the main bundle; 
             every other page is downloaded only when it is visited. */}
         <Suspense fallback={<div className="min-h-screen" />}>
         <Routes>
@@ -87,7 +93,7 @@ const App: React.FC = () => (
           {/* Public site routes */}
           <Route path="/" element={<DelhiGurugram_Edition26 />} />
 
-          {/* <Route path="/common-forms" element={<SinghaniyaTest />} /> */}
+    <Route path="/common-forms" element={<SinghaniyaTest />} />
 
           <Route path="/delhi-gurugram_edition-26-agenda" element={<DelhiGurugram_Edition26_Agenda />} />
           <Route path="/delhi-gurugram_edition-26-speakers" element={<DelhiGurugram_Edition26_Speakers />} />
@@ -110,6 +116,40 @@ const App: React.FC = () => (
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
           <Route path="/code-of-conduct" element={<CodeOfConduct />} />
+
+
+
+
+
+{/* Admin Routes */}
+
+<Route path="/admin/login" element={<AdminLogin />} />
+
+<Route element={<AdminProtectedRoute />}>
+  <Route path="/admin" element={<AdminLayout />}>
+    <Route index element={<Navigate to="/admin/dashboard" replace />} />
+
+    <Route
+      path="dashboard"
+      element={<AdminDashboard />}
+    />
+
+    <Route
+      path="registrations"
+      element={<AdminRegistrations />}
+    />
+  </Route>
+</Route>
+
+
+
+
+
+
+
+
+
+
 
 
           {/* 404 */}
