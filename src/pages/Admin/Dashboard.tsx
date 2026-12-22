@@ -61,9 +61,14 @@ export default function Dashboard() {
   // Event-wise registration data
   const eventCards = [
     {
-      slug: "bangalore_2025" as EventSlug,
-      title: "Bangalore 2025",
-      color: "#2563eb",
+      slug: "upcoming" as EventSlug,
+      title: "Upcoming Event",
+      color: "#db2777",
+    },
+    {
+      slug: "delhi_2026" as EventSlug,
+      title: "Delhi 2026",
+      color: "#9333ea",
     },
     {
       slug: "bangalore_2026" as EventSlug,
@@ -76,19 +81,14 @@ export default function Dashboard() {
       color: "#16a34a",
     },
     {
-      slug: "delhi_2026" as EventSlug,
-      title: "Delhi 2026",
-      color: "#9333ea",
+      slug: "bangalore_2025" as EventSlug,
+      title: "Bangalore 2025",
+      color: "#2563eb",
     },
     {
       slug: "mumbai_2025" as EventSlug,
       title: "Mumbai 2025",
       color: "#ea580c",
-    },
-    {
-      slug: "upcoming" as EventSlug,
-      title: "Upcoming Event",
-      color: "#db2777",
     },
   ];
 
@@ -112,42 +112,7 @@ export default function Dashboard() {
 
   return (
     <div style={{ padding: "24px" }}>
-      {/* Dashboard Header */}
-      <div
-        style={{
-          display: "flex",
-          justifyContent: "space-between",
-          alignItems: "center",
-          flexWrap: "wrap",
-          gap: "12px",
-          marginBottom: "24px",
-        }}
-      >
-        <div>
-          <h1 style={{ margin: 0, fontSize: "26px" }}>
-            Admin Dashboard
-          </h1>
 
-          <p style={{ color: "#666", marginTop: "6px" }}>
-            Registration overview and statistics
-          </p>
-        </div>
-
-        <button
-          onClick={fetchStats}
-          disabled={loading}
-          style={{
-            padding: "10px 18px",
-            background: "#2563eb",
-            color: "#fff",
-            border: "none",
-            borderRadius: "6px",
-            cursor: loading ? "not-allowed" : "pointer",
-          }}
-        >
-          {loading ? "Loading..." : "Refresh"}
-        </button>
-      </div>
 
       {/* Error Message */}
       {error && (
@@ -164,42 +129,11 @@ export default function Dashboard() {
         </div>
       )}
 
-      {/* Overall Statistics Cards */}
-      <div
-        style={{
-          display: "grid",
-          gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))",
-          gap: "18px",
-          marginBottom: "30px",
-        }}
-      >
-        {cards.map((card) => (
-          <div
-            key={card.title}
-            style={{
-              background: "#fff",
-              padding: "22px",
-              borderRadius: "10px",
-              border: "1px solid #e5e7eb",
-              borderLeft: `5px solid ${card.color}`,
-              boxShadow: "0 2px 8px rgba(0,0,0,0.04)",
-            }}
-          >
-            <p style={{ color: "#666", margin: "0 0 12px" }}>
-              {card.title}
-            </p>
-
-            <h2 style={{ fontSize: "30px", margin: 0 }}>
-              {loading ? "..." : card.value.toLocaleString("en-IN")}
-            </h2>
-          </div>
-        ))}
-      </div>
 
       {/* Event-wise Registrations */}
       <div style={{ marginBottom: "30px" }}>
-        <h2 style={{ marginTop: 0, marginBottom: "18px" }}>
-          Event-wise Registrations
+        <h2 style={{ marginTop: 0, marginBottom: "18px", fontWeight: "500" }}>
+          Event-Wise Registrations
         </h2>
 
         <div
@@ -283,7 +217,7 @@ export default function Dashboard() {
 
       {/* Partners Registration - Separate Section */}
       <div style={{ marginBottom: "30px" }}>
-        <h2 style={{ marginTop: 0, marginBottom: "18px" }}>
+        <h2 style={{ marginTop: 0, marginBottom: "18px", fontWeight: "500" }}>
           Partner Registrations
         </h2>
 
@@ -352,72 +286,6 @@ export default function Dashboard() {
         </div>
       </div>
 
-      {/* Industry-wise Registrations */}
-      <div
-        style={{
-          background: "#fff",
-          padding: "22px",
-          borderRadius: "10px",
-          border: "1px solid #e5e7eb",
-        }}
-      >
-        <h2 style={{ marginTop: 0, marginBottom: "20px" }}>
-          Industry-wise Registrations
-        </h2>
-
-        {loading ? (
-          <p>Loading industry data...</p>
-        ) : stats?.industry_wise.length ? (
-          <div style={{ display: "grid", gap: "18px" }}>
-            {stats.industry_wise.map((item) => {
-              const maxValue = Math.max(
-                ...stats.industry_wise.map((industry) => industry.total),
-                1
-              );
-
-              const percentage = (item.total / maxValue) * 100;
-
-              return (
-                <div key={item.industry}>
-                  <div
-                    style={{
-                      display: "flex",
-                      justifyContent: "space-between",
-                      gap: "12px",
-                      marginBottom: "7px",
-                    }}
-                  >
-                    <strong>{item.industry}</strong>
-                    <span>{item.total.toLocaleString("en-IN")}</span>
-                  </div>
-
-                  <div
-                    style={{
-                      height: "10px",
-                      background: "#e5e7eb",
-                      borderRadius: "20px",
-                      overflow: "hidden",
-                    }}
-                  >
-                    <div
-                      style={{
-                        width: `${percentage}%`,
-                        height: "100%",
-                        background: "#2563eb",
-                        borderRadius: "20px",
-                      }}
-                    />
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        ) : (
-          <p style={{ color: "#666" }}>
-            No industry data available.
-          </p>
-        )}
-      </div>
     </div>
   );
 }

@@ -529,8 +529,9 @@ const handleSort = (column: string) => {
               </div>
 
               {!isEditing && (
+
                 <div style={{ display: "flex", gap: "10px" }}>
-                  <button
+                  {/* <button
                     onClick={handleEdit}
                     style={{
                       padding: "10px 20px",
@@ -538,9 +539,9 @@ const handleSort = (column: string) => {
                     }}
                   >
                     Edit Registration
-                  </button>
+                  </button> */}
 
-                  <button
+                  {/* <button
                     onClick={() =>
                       handleDelete(
                         Number(selectedRegistration.id),
@@ -562,8 +563,9 @@ const handleSort = (column: string) => {
                     {deletingId === Number(selectedRegistration.id)
                       ? "Deleting..."
                       : "Delete"}
-                  </button>
+                  </button> */}
                 </div>
+                
               )}
             </div>
 
@@ -1107,7 +1109,7 @@ const handleSort = (column: string) => {
                             View
                           </button>
 
-                          <button
+                          {/* <button
                             onClick={() =>
                               handleDelete(
                                 item.id,
@@ -1133,7 +1135,8 @@ const handleSort = (column: string) => {
                             {deletingId === item.id
                               ? "Deleting..."
                               : "Delete"}
-                          </button>
+                          </button> */}
+
                         </div>
                       </td>
                     </tr>

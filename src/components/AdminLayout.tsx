@@ -10,8 +10,12 @@ import { logoutAdmin } from "../services/authService";
 
 const eventLinks = [
   {
-    label: "Bangalore 2025",
-    slug: "bangalore_2025",
+    label: "Upcoming Event",
+    slug: "upcoming",
+  },
+  {
+    label: "Delhi 2026",
+    slug: "delhi_2026",
   },
   {
     label: "Bangalore 2026",
@@ -22,16 +26,12 @@ const eventLinks = [
     slug: "delhi_2025",
   },
   {
-    label: "Delhi 2026",
-    slug: "delhi_2026",
+    label: "Bangalore 2025",
+    slug: "bangalore_2025",
   },
   {
     label: "Mumbai 2025",
     slug: "mumbai_2025",
-  },
-  {
-    label: "Upcoming Event",
-    slug: "upcoming",
   },
 ];
 
