@@ -1,5 +1,6 @@
 
 import api from "./api";
+import nodeApi from "./nodeApi";
 
 // Registration interface
 // Different event tables may have different columns,
@@ -60,7 +61,7 @@ export const getRegistrations = async (
   sortBy = "id",
   sortOrder: "ASC" | "DESC" = "DESC"
 ): Promise<RegistrationResponse> => {
-  const response = await api.get("registrations/list.php", {
+  const response = await nodeApi.get("registrations/list", {
     params: {
       page,
       limit,
@@ -75,12 +76,13 @@ export const getRegistrations = async (
 };
 
 
+
 // Get registration details
 export const getRegistrationDetails = async (
   id: number,
   event: EventSlug = DEFAULT_EVENT
 ) => {
-  const response = await api.get("registrations/details.php", {
+  const response = await nodeApi.get("registrations/details", {
     params: {
       id,
       event,
@@ -90,13 +92,16 @@ export const getRegistrationDetails = async (
   return response.data;
 };
 
+
+
+
 // Update registration
 export const updateRegistration = async (
   id: number,
   data: Record<string, unknown>,
   event: EventSlug = DEFAULT_EVENT
 ) => {
-  const response = await api.post("registrations/update.php", {
+  const response = await nodeApi.post("registrations/update", {
     id,
     ...data,
     event,
@@ -105,12 +110,16 @@ export const updateRegistration = async (
   return response.data;
 };
 
+
+
+
+
 // Delete registration
 export const deleteRegistration = async (
   id: number,
   event: EventSlug = DEFAULT_EVENT
 ) => {
-  const response = await api.post("registrations/delete.php", {
+  const response = await nodeApi.post("registrations/delete", {
     id,
     event,
   });
@@ -118,12 +127,13 @@ export const deleteRegistration = async (
   return response.data;
 };
 
+
 // Export registrations CSV
 export const exportRegistrations = async (
   search = "",
   event: EventSlug = DEFAULT_EVENT
 ) => {
-  const response = await api.get("registrations/export.php", {
+  const response = await nodeApi.get("registrations/export", {
     params: {
       search,
       event,
@@ -133,6 +143,7 @@ export const exportRegistrations = async (
 
   return response.data;
 };
+
 
 // Dashboard statistics
 export interface DashboardStats {
@@ -156,7 +167,7 @@ export interface DashboardStats {
 
 // Get dashboard statistics
 export const getRegistrationStats = async (): Promise<DashboardStats> => {
-  const response = await api.get("registrations/stats.php");
+  const response = await nodeApi.get("registrations/stats");
 
   if (!response.data.success) {
     throw new Error(

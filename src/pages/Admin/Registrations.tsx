@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import {
@@ -168,7 +167,6 @@ export default function Registrations() {
   const [sortBy, setSortBy] = useState("id");
   const [sortOrder, setSortOrder] = useState<"ASC" | "DESC">("DESC");
 
-
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
@@ -200,16 +198,15 @@ export default function Registrations() {
       setLoading(true);
       setError("");
 
-      try {        
+      try {
         const response = await getRegistrations(
           page,
           limit,
           search,
           event,
           sortBy,
-          sortOrder
+          sortOrder,
         );
-
 
         if (!active) return;
 
@@ -220,7 +217,7 @@ export default function Registrations() {
         if (!active) return;
 
         setError(
-          err.response?.data?.message || "Unable to load registrations."
+          err.response?.data?.message || "Unable to load registrations.",
         );
       } finally {
         if (active) setLoading(false);
@@ -240,21 +237,17 @@ export default function Registrations() {
     setPage(1);
   };
 
+  // Handle column sorting
+  const handleSort = (column: string) => {
+    if (sortBy === column) {
+      setSortOrder((previous) => (previous === "ASC" ? "DESC" : "ASC"));
+    } else {
+      setSortBy(column);
+      setSortOrder("ASC");
+    }
 
-// Handle column sorting
-const handleSort = (column: string) => {
-  if (sortBy === column) {
-    setSortOrder((previous) =>
-      previous === "ASC" ? "DESC" : "ASC"
-    );
-  } else {
-    setSortBy(column);
-    setSortOrder("ASC");
-  }
-
-  setPage(1);
-};
-
+    setPage(1);
+  };
 
   // Back to registration list
   const handleBack = () => {
@@ -287,7 +280,7 @@ const handleSort = (column: string) => {
       setDetailsError(
         err.response?.data?.message ||
           err.message ||
-          "Unable to load registration details."
+          "Unable to load registration details.",
       );
     } finally {
       setDetailsLoading(false);
@@ -335,8 +328,7 @@ const handleSort = (column: string) => {
       };
 
       if ("age_acknowledged" in payload) {
-        payload.age_acknowledged =
-          formData.age_acknowledged === "1" ? 1 : 0;
+        payload.age_acknowledged = formData.age_acknowledged === "1" ? 1 : 0;
       }
 
       const id = Number(selectedRegistration.id);
@@ -356,10 +348,8 @@ const handleSort = (column: string) => {
 
       setRecords((previous) =>
         previous.map((item) =>
-          item.id === id
-            ? ({ ...item, ...payload } as Registration)
-            : item
-        )
+          item.id === id ? ({ ...item, ...payload } as Registration) : item,
+        ),
       );
 
       setIsEditing(false);
@@ -369,7 +359,7 @@ const handleSort = (column: string) => {
       setSaveError(
         err.response?.data?.message ||
           err.message ||
-          "Unable to update registration."
+          "Unable to update registration.",
       );
     } finally {
       setSaving(false);
@@ -379,7 +369,7 @@ const handleSort = (column: string) => {
   // Delete registration
   const handleDelete = async (id: number, name: string) => {
     const confirmed = window.confirm(
-      `Are you sure you want to delete registration of ${name}? This action cannot be undone.`
+      `Are you sure you want to delete registration of ${name}? This action cannot be undone.`,
     );
 
     if (!confirmed) return;
@@ -411,7 +401,7 @@ const handleSort = (column: string) => {
       setDeleteMessage(
         err.response?.data?.message ||
           err.message ||
-          "Unable to delete registration."
+          "Unable to delete registration.",
       );
     } finally {
       setDeletingId(null);
@@ -427,7 +417,7 @@ const handleSort = (column: string) => {
       const blob = await exportRegistrations(search, event);
 
       const url = window.URL.createObjectURL(
-        new Blob([blob], { type: "text/csv;charset=utf-8;" })
+        new Blob([blob], { type: "text/csv;charset=utf-8;" }),
       );
 
       const link = document.createElement("a");
@@ -475,10 +465,7 @@ const handleSort = (column: string) => {
   // Get phone number from different event table schemas
   const getPhone = (item: Registration) => {
     return (
-      item.phone_number ||
-      item.contact_number ||
-      item.mobile_number ||
-      "—"
+      item.phone_number || item.contact_number || item.mobile_number || "—"
     );
   };
 
@@ -490,46 +477,27 @@ const handleSort = (column: string) => {
   // Details and Edit View
   if (detailsLoading || detailsError || selectedRegistration) {
     return (
-      <div style={{ padding: "24px" }}>
-        <button
-          onClick={handleBack}
-          style={{
-            padding: "9px 16px",
-            marginBottom: "20px",
-            cursor: "pointer",
-          }}
-        >
-          ← Back to Registrations
-        </button>
-
+      <div className="responsive-padding">
         {detailsLoading && <p>Loading registration details...</p>}
 
-        {detailsError && (
-          <p style={{ color: "red" }}>{detailsError}</p>
-        )}
+        {detailsError && <p style={{ color: "red" }}>{detailsError}</p>}
 
         {selectedRegistration && (
           <>
-            <div
-              style={{
-                display: "flex",
-                justifyContent: "space-between",
-                alignItems: "center",
-                flexWrap: "wrap",
-                gap: "12px",
-              }}
-            >
-              <div>
+            <div>
+              <div className="backregdetails">
+                <button onClick={handleBack} style={{ cursor: "pointer" }}>
+                  ← Back
+                </button>
+
                 <h2>
                   {isEditing ? "Edit Registration" : "Registration Details"}
                 </h2>
-                <p style={{ color: "#666" }}>
-                  Event: {eventLabel}
-                </p>
+
+                <p style={{ color: "#666" }}>Event: {eventLabel}</p>
               </div>
 
               {!isEditing && (
-
                 <div style={{ display: "flex", gap: "10px" }}>
                   {/* <button
                     onClick={handleEdit}
@@ -565,25 +533,19 @@ const handleSort = (column: string) => {
                       : "Delete"}
                   </button> */}
                 </div>
-                
               )}
             </div>
 
-            {saveSuccess && (
-              <p style={{ color: "green" }}>{saveSuccess}</p>
-            )}
+            {saveSuccess && <p style={{ color: "green" }}>{saveSuccess}</p>}
 
-            {saveError && (
-              <p style={{ color: "red" }}>{saveError}</p>
-            )}
+            {saveError && <p style={{ color: "red" }}>{saveError}</p>}
 
             {isEditing ? (
               <>
                 <div
                   style={{
                     display: "grid",
-                    gridTemplateColumns:
-                      "repeat(auto-fit, minmax(260px, 1fr))",
+                    gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
                     gap: "16px",
                     marginTop: "20px",
                   }}
@@ -592,8 +554,8 @@ const handleSort = (column: string) => {
                     .filter((field) =>
                       Object.prototype.hasOwnProperty.call(
                         selectedRegistration,
-                        field
-                      )
+                        field,
+                      ),
                     )
                     .map((field) => (
                       <div key={field}>
@@ -677,8 +639,7 @@ const handleSort = (column: string) => {
               <div
                 style={{
                   display: "grid",
-                  gridTemplateColumns:
-                    "repeat(auto-fit, minmax(260px, 1fr))",
+                  gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
                   gap: "16px",
                   marginTop: "20px",
                 }}
@@ -718,10 +679,30 @@ const handleSort = (column: string) => {
             )}
           </>
         )}
+
+        <style>{`
+          .responsive-padding {
+            padding: 24px;
+          }
+          .backregdetails{
+            display: flex;
+            justify-content: space-between;
+          }
+
+          @media (max-width: 767px) {
+            .responsive-padding {
+              padding: 10px;
+            }
+            .backregdetails{
+              flex-direction: column;
+              align-items: flex-start;
+              gap: 10px;
+            }
+          }
+        `}</style>
       </div>
     );
   }
-
 
   // Registration Listing
 
@@ -767,16 +748,6 @@ const handleSort = (column: string) => {
           >
             {eventLabel} Registrations
           </h2>
-
-          <p
-            style={{
-              margin: "7px 0 0",
-              fontSize: "14px",
-              color: "#64748b",
-            }}
-          >
-            Manage and view all event registrations.
-          </p>
         </div>
 
         <div
@@ -952,71 +923,71 @@ const handleSort = (column: string) => {
 
               <thead>
                 <tr>
-                  
-{[
-  { label: "ID", key: "id" },
-  { label: "Name", key: "name" },
-  { label: "Email", key: "email" },
-  { label: "Phone", key: "phone" },
-  { label: "Organization / Company", key: "organization" },
-  { label: "Industry", key: "industry" },
-  { label: "City", key: "city" },
-  { label: "Created At", key: "created_at" },
-  { label: "Action", key: null },
-].map((heading) => (
-  <th
-    key={heading.label}
-    style={{
-      padding: "15px 12px",
-      background: "#f1f5f9",
-      color: "#334155",
-      fontWeight: 700,
-      fontSize: "12px",
-      textAlign: "left",
-      borderBottom: "1px solid #e2e8f0",
-      whiteSpace: "nowrap",
-    }}
-  >
-    {heading.key ? (
-      <button
-        type="button"
-        onClick={() => handleSort(heading.key!)}
-        title={`Sort by ${heading.label}`}
-        style={{
-          display: "inline-flex",
-          alignItems: "center",
-          gap: "7px",
-          padding: 0,
-          border: "none",
-          background: "transparent",
-          color: sortBy === heading.key ? "#2563eb" : "#334155",
-          fontSize: "12px",
-          fontWeight: 700,
-          cursor: "pointer",
-          whiteSpace: "nowrap",
-        }}
-      >
-        {heading.label}
+                  {[
+                    { label: "ID", key: "id" },
+                    { label: "Name", key: "name" },
+                    { label: "Email", key: "email" },
+                    { label: "Phone", key: "phone" },
+                    { label: "Organization / Company", key: "organization" },
+                    { label: "Industry", key: "industry" },
+                    { label: "City", key: "city" },
+                    { label: "Created At", key: "created_at" },
+                    { label: "Action", key: null },
+                  ].map((heading) => (
+                    <th
+                      key={heading.label}
+                      style={{
+                        padding: "15px 12px",
+                        background: "#f1f5f9",
+                        color: "#334155",
+                        fontWeight: 700,
+                        fontSize: "12px",
+                        textAlign: "left",
+                        borderBottom: "1px solid #e2e8f0",
+                        whiteSpace: "nowrap",
+                      }}
+                    >
+                      {heading.key ? (
+                        <button
+                          type="button"
+                          onClick={() => handleSort(heading.key!)}
+                          title={`Sort by ${heading.label}`}
+                          style={{
+                            display: "inline-flex",
+                            alignItems: "center",
+                            gap: "7px",
+                            padding: 0,
+                            border: "none",
+                            background: "transparent",
+                            color:
+                              sortBy === heading.key ? "#2563eb" : "#334155",
+                            fontSize: "12px",
+                            fontWeight: 700,
+                            cursor: "pointer",
+                            whiteSpace: "nowrap",
+                          }}
+                        >
+                          {heading.label}
 
-        <span
-          style={{
-            fontSize: "14px",
-            color: sortBy === heading.key ? "#2563eb" : "#94a3b8",
-          }}
-        >
-          {sortBy === heading.key
-            ? sortOrder === "ASC"
-              ? "↑"
-              : "↓"
-            : "↕"}
-        </span>
-      </button>
-    ) : (
-      heading.label
-    )}
-  </th>
-))}
-
+                          <span
+                            style={{
+                              fontSize: "14px",
+                              color:
+                                sortBy === heading.key ? "#2563eb" : "#94a3b8",
+                            }}
+                          >
+                            {sortBy === heading.key
+                              ? sortOrder === "ASC"
+                                ? "↑"
+                                : "↓"
+                              : "↕"}
+                          </span>
+                        </button>
+                      ) : (
+                        heading.label
+                      )}
+                    </th>
+                  ))}
                 </tr>
               </thead>
 
@@ -1026,14 +997,11 @@ const handleSort = (column: string) => {
                     <tr
                       key={item.id}
                       style={{
-                        background:
-                          index % 2 === 0 ? "#ffffff" : "#f8fafc",
+                        background: index % 2 === 0 ? "#ffffff" : "#f8fafc",
                       }}
                     >
                       <td style={tableCellStyle}>
-                        <span style={{ fontWeight: 600 }}>
-                          {item.id}
-                        </span>
+                        <span style={{ fontWeight: 600 }}>{item.id}</span>
                       </td>
 
                       <td
@@ -1055,9 +1023,7 @@ const handleSort = (column: string) => {
                         {item.official_email || "—"}
                       </td>
 
-                      <td style={tableCellStyle}>
-                        {getPhone(item)}
-                      </td>
+                      <td style={tableCellStyle}>{getPhone(item)}</td>
 
                       <td
                         style={{
@@ -1068,13 +1034,9 @@ const handleSort = (column: string) => {
                         {getOrganization(item)}
                       </td>
 
-                      <td style={tableCellStyle}>
-                        {item.industry || "—"}
-                      </td>
+                      <td style={tableCellStyle}>{item.industry || "—"}</td>
 
-                      <td style={tableCellStyle}>
-                        {item.city || "—"}
-                      </td>
+                      <td style={tableCellStyle}>{item.city || "—"}</td>
 
                       <td
                         style={{
@@ -1136,7 +1098,6 @@ const handleSort = (column: string) => {
                               ? "Deleting..."
                               : "Delete"}
                           </button> */}
-
                         </div>
                       </td>
                     </tr>

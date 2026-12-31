@@ -1,5 +1,5 @@
 
-import api from "./api";
+import nodeApi from "./nodeApi";
 
 export interface Admin {
   id: number;
@@ -11,7 +11,7 @@ export const loginAdmin = async (
   email: string,
   password: string
 ) => {
-  const response = await api.post("auth/login.php", {
+  const response = await nodeApi.post("auth/login", {
     email,
     password,
   });
@@ -20,11 +20,13 @@ export const loginAdmin = async (
 };
 
 export const getCurrentAdmin = async () => {
-  const response = await api.get("auth/me.php");
+  const response = await nodeApi.get("auth/me");
+
   return response.data;
 };
 
 export const logoutAdmin = async () => {
-  const response = await api.post("auth/logout.php");
+  const response = await nodeApi.post("auth/logout");
+
   return response.data;
 };
