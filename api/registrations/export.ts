@@ -1,7 +1,7 @@
 
 import type { VercelRequest, VercelResponse } from "@vercel/node";
 import { jwtVerify } from "jose";
-import { pool } from "../_lib/db";
+import { pool } from "../_lib/db.js";
 
 // Allowed event tables and search columns
 const EVENTS: Record<
@@ -342,13 +342,3 @@ export default async function handler(
     });
   }
 }
-
-
-
-7.6_S   = 5.6_emi, 1_bke, 1_ptrl - Fxd
-6_P     = 1_cyl, 1_sip, 1_rcg, 1_ele, 1_wtr, 1_cmt - Fxd
-4_H     = 3_gry, 0.3_mct, 0.2_cmt, 0.5_cas - Fxd
-1_K     = 1_exp
-1.4_W   = 0.5_tvl, 0.5_exp, 0.4_Amt
-
-Ttl = 20

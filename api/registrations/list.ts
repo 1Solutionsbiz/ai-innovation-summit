@@ -1,7 +1,7 @@
 
 import type { VercelRequest, VercelResponse } from "@vercel/node";
 import { jwtVerify } from "jose";
-import { pool } from "../_lib/db";
+import { pool } from "../_lib/db.js";
 
 const EVENTS = {
   upcoming: {
