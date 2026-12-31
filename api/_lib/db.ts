@@ -1,22 +1,31 @@
-
 import dotenv from "dotenv";
 import path from "path";
 import { Pool } from "pg";
 
-// Explicitly load .env.local from project root
+// Load local environment variables.
+// Vercel environment variables are provided by the platform.
 dotenv.config({
   path: path.resolve(process.cwd(), ".env.local"),
 });
 
-const connectionString = process.env.NEON_DATABASE_URL;
+// Use production database on Vercel Production.
+// Use source/local database for local development and preview.
+const isVercelProduction =
+  process.env.VERCEL_ENV === "production";
+
+const connectionString = isVercelProduction
+  ? process.env.NEON_PRODUCTION_DATABASE_URL
+  : process.env.NEON_DATABASE_URL;
 
 if (!connectionString) {
   throw new Error(
-    "NEON_DATABASE_URL is missing. Please check .env.local in project root."
+    isVercelProduction
+      ? "NEON_PRODUCTION_DATABASE_URL is missing."
+      : "NEON_DATABASE_URL is missing."
   );
 }
 
-// Reuse PostgreSQL connection pool
+// Reuse PostgreSQL connection pool.
 const globalForPg = globalThis as typeof globalThis & {
   pgPool?: Pool;
 };

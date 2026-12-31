@@ -1,8 +1,7 @@
-
 import type { VercelRequest, VercelResponse } from "@vercel/node";
 import { compare } from "bcryptjs";
 import { SignJWT } from "jose";
-import { pool } from "../_lib/db";
+import { pool } from "../_lib/db.js";
 
 const COOKIE_NAME = "admin_token";
 const TOKEN_EXPIRY = "8h";
@@ -74,7 +73,6 @@ export default async function handler(
       });
     }
 
-    // PHP bcrypt hashes may use the $2y$ prefix.
     const passwordHash = String(admin.password_hash).replace(
       /^\$2y\$/,
       "$2b$"
